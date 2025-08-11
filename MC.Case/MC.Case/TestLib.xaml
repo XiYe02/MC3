@@ -1,0 +1,23 @@
+﻿<Window x:Class="MC.Case.TestLib"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:MC.Case"
+        mc:Ignorable="d"
+        SizeToContent="Height"
+        Title="封装测试"  Width="800">
+    <StackPanel Orientation="Vertical">
+        <Button Height="30" Width="120"  x:Name="btnTestConn" Margin="0,10" Click="btnTestConn_Click">连接</Button>
+        <Button Height="30" Width="120"  x:Name="btnTestClose" Margin="0,10" Click="btnTestClose_Click">断开</Button>
+        <Button Height="30" Width="120"  x:Name="btnBatchRead" Margin="0,10" Click="btnBatchRead_Click">成批读</Button>
+        <Button Height="30" Width="120"  x:Name="btnRadomRead" Margin="0,10" Click="btnRadomRead_Click">随机读</Button>
+        <Button Height="30" Width="120"  x:Name="btnMultiRead" Margin="0,10" Click="btnMultiRead_Click">多块读</Button>
+        <Button Height="30" Width="120"  x:Name="btnBatchWrite" Margin="0,10" Click="btnBatchWrite_Click">成批写</Button>
+        <Button Height="30" Width="120"  x:Name="btnRadomWriteBit" Margin="0,10" Click="btnRadomWriteBit_Click">随机写bit</Button>
+        <Button Height="30" Width="120"  x:Name="btnRadomWriteWord" Margin="0,10" Click="btnRadomWriteWord_Click">随机写word</Button>
+        <Button Height="30" Width="120"  x:Name="btnMultiWrite" Margin="0,10" Click="btnMultiWrite_Click">多块写</Button>
+        <Button Height="30" Width="120"  x:Name="btnRun" Margin="0,10" Click="btnRun_Click">启动</Button>
+        <Button Height="30" Width="120"  x:Name="btnStop" Margin="0,10" Click="btnStop_Click">停止</Button>
+    </StackPanel>
+</Window>

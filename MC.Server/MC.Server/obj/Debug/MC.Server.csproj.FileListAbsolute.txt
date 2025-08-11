@@ -1,0 +1,14 @@
+E:\上位机系列课程\第三阶段 上位机通信与应用\(四)三菱MC3E协议\源码\MC.Server\MC.Server\obj\Debug\MC.Server.csproj.AssemblyReference.cache
+E:\上位机系列课程\第三阶段 上位机通信与应用\(四)三菱MC3E协议\源码\MC.Server\MC.Server\obj\Debug\MC.Server.Properties.Resources.resources
+E:\上位机系列课程\第三阶段 上位机通信与应用\(四)三菱MC3E协议\源码\MC.Server\MC.Server\obj\Debug\MC.Server.csproj.GenerateResource.cache
+E:\上位机系列课程\第三阶段 上位机通信与应用\(四)三菱MC3E协议\源码\MC.Server\MC.Server\obj\Debug\MC.Server.csproj.CoreCompileInputs.cache
+E:\上位机系列课程\第三阶段 上位机通信与应用\(四)三菱MC3E协议\源码\MC.Server\MC.Server\bin\Debug\MC.Server.exe.config
+E:\上位机系列课程\第三阶段 上位机通信与应用\(四)三菱MC3E协议\源码\MC.Server\MC.Server\bin\Debug\MC.Server.exe
+E:\上位机系列课程\第三阶段 上位机通信与应用\(四)三菱MC3E协议\源码\MC.Server\MC.Server\bin\Debug\MC.Server.pdb
+E:\上位机系列课程\第三阶段 上位机通信与应用\(四)三菱MC3E协议\源码\MC.Server\MC.Server\bin\Debug\AxInterop.ActProgTypeLib.dll
+E:\上位机系列课程\第三阶段 上位机通信与应用\(四)三菱MC3E协议\源码\MC.Server\MC.Server\bin\Debug\Interop.ActProgTypeLib.dll
+E:\上位机系列课程\第三阶段 上位机通信与应用\(四)三菱MC3E协议\源码\MC.Server\MC.Server\obj\Debug\MC.Server.csproj.Up2Date
+E:\上位机系列课程\第三阶段 上位机通信与应用\(四)三菱MC3E协议\源码\MC.Server\MC.Server\obj\Debug\MC.Server.exe
+E:\上位机系列课程\第三阶段 上位机通信与应用\(四)三菱MC3E协议\源码\MC.Server\MC.Server\obj\Debug\MC.Server.pdb
+E:\上位机系列课程\第三阶段 上位机通信与应用\(四)三菱MC3E协议\源码\MC.Server\MC.Server\obj\Debug\MC.Server.exe.config
+E:\上位机系列课程\第三阶段 上位机通信与应用\(四)三菱MC3E协议\源码\MC.Server\MC.Server\obj\Debug\MC.Server.FrmServer.resources

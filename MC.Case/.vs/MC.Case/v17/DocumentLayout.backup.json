@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\\u4E0A\u4F4D\u673A\u7CFB\u5217\u8BFE\u7A0B\\\u7B2C\u4E09\u9636\u6BB5 \u4E0A\u4F4D\u673A\u901A\u4FE1\u4E0E\u5E94\u7528\\(\u56DB)\u4E09\u83F1MC3E\u534F\u8BAE\\\u6E90\u7801\\MC.Case\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1B4CFE3A-E3E1-4E2E-9127-AF40865D296A}|MC.Case\\MC.Case.csproj|e:\\\u4E0A\u4F4D\u673A\u7CFB\u5217\u8BFE\u7A0B\\\u7B2C\u4E09\u9636\u6BB5 \u4E0A\u4F4D\u673A\u901A\u4FE1\u4E0E\u5E94\u7528\\(\u56DB)\u4E09\u83F1mc3e\u534F\u8BAE\\\u6E90\u7801\\mc.case\\mc.case\\casethird.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{1B4CFE3A-E3E1-4E2E-9127-AF40865D296A}|MC.Case\\MC.Case.csproj|solutionrelative:mc.case\\casethird.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B4CFE3A-E3E1-4E2E-9127-AF40865D296A}|MC.Case\\MC.Case.csproj|e:\\\u4E0A\u4F4D\u673A\u7CFB\u5217\u8BFE\u7A0B\\\u7B2C\u4E09\u9636\u6BB5 \u4E0A\u4F4D\u673A\u901A\u4FE1\u4E0E\u5E94\u7528\\(\u56DB)\u4E09\u83F1mc3e\u534F\u8BAE\\\u6E90\u7801\\mc.case\\mc.case\\casethird.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{1B4CFE3A-E3E1-4E2E-9127-AF40865D296A}|MC.Case\\MC.Case.csproj|solutionrelative:mc.case\\casethird.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CaseThird.xaml",
+              "DocumentMoniker": "E:\\\u4E0A\u4F4D\u673A\u7CFB\u5217\u8BFE\u7A0B\\\u7B2C\u4E09\u9636\u6BB5 \u4E0A\u4F4D\u673A\u901A\u4FE1\u4E0E\u5E94\u7528\\(\u56DB)\u4E09\u83F1MC3E\u534F\u8BAE\\\u6E90\u7801\\MC.Case\\MC.Case\\CaseThird.xaml",
+              "RelativeDocumentMoniker": "MC.Case\\CaseThird.xaml",
+              "ToolTip": "E:\\\u4E0A\u4F4D\u673A\u7CFB\u5217\u8BFE\u7A0B\\\u7B2C\u4E09\u9636\u6BB5 \u4E0A\u4F4D\u673A\u901A\u4FE1\u4E0E\u5E94\u7528\\(\u56DB)\u4E09\u83F1MC3E\u534F\u8BAE\\\u6E90\u7801\\MC.Case\\MC.Case\\CaseThird.xaml",
+              "RelativeToolTip": "MC.Case\\CaseThird.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-07-04T09:08:16.821Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CaseThird.xaml.cs",
+              "DocumentMoniker": "E:\\\u4E0A\u4F4D\u673A\u7CFB\u5217\u8BFE\u7A0B\\\u7B2C\u4E09\u9636\u6BB5 \u4E0A\u4F4D\u673A\u901A\u4FE1\u4E0E\u5E94\u7528\\(\u56DB)\u4E09\u83F1MC3E\u534F\u8BAE\\\u6E90\u7801\\MC.Case\\MC.Case\\CaseThird.xaml.cs",
+              "RelativeDocumentMoniker": "MC.Case\\CaseThird.xaml.cs",
+              "ToolTip": "E:\\\u4E0A\u4F4D\u673A\u7CFB\u5217\u8BFE\u7A0B\\\u7B2C\u4E09\u9636\u6BB5 \u4E0A\u4F4D\u673A\u901A\u4FE1\u4E0E\u5E94\u7528\\(\u56DB)\u4E09\u83F1MC3E\u534F\u8BAE\\\u6E90\u7801\\MC.Case\\MC.Case\\CaseThird.xaml.cs",
+              "RelativeToolTip": "MC.Case\\CaseThird.xaml.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAYwJUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-04T09:08:57.138Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
